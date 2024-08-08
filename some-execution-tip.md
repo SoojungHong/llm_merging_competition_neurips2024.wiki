@@ -6,3 +6,16 @@
 (llm-merging) soojung@soojung-X299-UD4:~/PycharmProjects/llm_merging_competition_neurips2024$ echo $PYTHONPATH
 
 /home/soojung/PycharmProjects/llm_merging_competition_neurips2024
+
+
+### How to execute following test command 
+
+python llm_merging/main.py -m {merging_method}
+
+python llm_merging/main.py -m llama_avg
+
+or 
+
+python llm_merging/main.py -m flan_t5_avg
+
+`llama_avg` or `flan_t5_avg` are specified in setup.py-s entry point 
