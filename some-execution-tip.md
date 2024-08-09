@@ -19,3 +19,12 @@ or
 python llm_merging/main.py -m flan_t5_avg
 
 `llama_avg` or `flan_t5_avg` are specified in setup.py-s entry point 
+
+
+### Hugging Face Authentication Token 
+
+name : cyrius11
+
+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
+
+
