@@ -28,3 +28,7 @@ name : cyrius11
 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
 
 
+(llm-merging) soojung@soojung-X299-UD4:~/PycharmProjects/llm_merging_competition_neurips2024$ export HF_AUTH_TOKEN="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"
+
+
+
