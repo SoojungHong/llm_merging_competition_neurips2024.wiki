@@ -30,5 +30,7 @@ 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
 
 (llm-merging) soojung@soojung-X299-UD4:~/PycharmProjects/llm_merging_competition_neurips2024$ export HF_AUTH_TOKEN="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"
 
+### How to fix HF_AUTH_TOKEN setting error, during debugging, it failed to read HF_AUTH_TOKEN 
+
 
 
