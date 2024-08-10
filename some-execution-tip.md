@@ -40,6 +40,26 @@ os.environ["HF_AUTH_TOKEN"] = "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"
 
 export HF_AUTH_TOKEN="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"
 
+(From terminal) 
+
+    Go to your home directory:
+
+    cd ~
+
+    type this command:
+
+    sudo gedit ~/.bashrc
+
+this will ask you for root password, as you want to set the path.
+
+    make a variable HOME = /home/user/data -> as your home to access the information. and use this variable like:
+
+    PATH = ${HOME}/path_to_the_desired_application
+
+before exiting the bashrc file, save the modified changes... This should work and you can edit your path in bashrc file.
+
+
+
 
 
 
