@@ -36,7 +36,10 @@ The temporary fix is setting following code, where os.environ["HF_AUTH_TOKEN"] i
 
 os.environ["HF_AUTH_TOKEN"] = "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"
 
-### how to set os.environ in python
+### how to set os.environ in linux
+
+export HF_AUTH_TOKEN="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"
+
 
 
 
