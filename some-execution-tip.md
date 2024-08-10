@@ -32,5 +32,9 @@ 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
 
 ### How to fix HF_AUTH_TOKEN setting error, during debugging, it failed to read HF_AUTH_TOKEN 
 
+### how to set os.environ in python
+
+
+
 
 
