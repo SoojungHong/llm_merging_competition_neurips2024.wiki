@@ -1,4 +1,9 @@
-### 1. create new merge class and method in it
+### 1. create new merge class and method in it. and modify following files 
+
+create NewFlanT5Avg.py
+
+Modify setup.py 
+
 
 ### 2. execute these 
 
