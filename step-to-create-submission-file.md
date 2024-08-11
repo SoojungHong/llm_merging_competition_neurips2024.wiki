@@ -4,6 +4,8 @@ create NewFlanT5Avg.py
 
 Modify setup.py 
 
+Modify __init__.py
+
 
 ### 2. execute these 
 
