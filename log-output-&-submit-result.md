@@ -22,6 +22,11 @@ result in /output/flan_t5_avg/scores.jsonl
 `{"cosmos_qa": {"accuracy": 0.736}, "xsum": {"rouge1": 0.37, "rouge2": 0.175, "rougeL": 0.318, "rougeLsum": 0.319}}`
 
 
+### How to archive for submission 
+
+(llm-merging) soojung@soojung-X299-UD4:~/LLM-Merging$ tar -cvf NewFlanT5Avg.tar ~/LLM-Merging
+
+
 
 
 
