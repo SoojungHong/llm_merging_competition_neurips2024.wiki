@@ -24,7 +24,9 @@ result in /output/flan_t5_avg/scores.jsonl
 
 ### How to archive for submission 
 
-(llm-merging) soojung@soojung-X299-UD4:~/LLM-Merging$ tar -cvf NewFlanT5Avg.tar ~/LLM-Merging
+The name of the tar file should be the merge method stated in the setup.py 
+
+(llm-merging) soojung@soojung-X299-UD4:~/LLM-Merging$ tar -cvf new_flan_t5_avg.tar ~/LLM-Merging
 
 
 
