@@ -22,10 +22,7 @@ python llm_merging/main.py -m flan_t5_avg
 
 
 ### Hugging Face Authentication Token 
-
-name : cyrius11
-
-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
+Set up the Hugging Face Authentication Token 
 
 
 (llm-merging) soojung@soojung-X299-UD4:~/PycharmProjects/llm_merging_competition_neurips2024$ export HF_AUTH_TOKEN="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"
